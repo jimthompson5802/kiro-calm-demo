@@ -1,0 +1,26 @@
+{
+  "id": "nodes/the-kiro-user",
+  "title": "The KIRO User",
+  "description": "Details",
+  "source": "@site/docs/nodes/the-kiro-user.md",
+  "sourceDirName": "nodes",
+  "slug": "/nodes/the-kiro-user",
+  "permalink": "/nodes/the-kiro-user",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "the-kiro-user",
+    "title": "The KIRO User"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Home",
+    "permalink": "/"
+  },
+  "next": {
+    "title": "The Application",
+    "permalink": "/nodes/the-application"
+  }
+}

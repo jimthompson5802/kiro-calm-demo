@@ -1,0 +1,26 @@
+{
+  "id": "relationships/user-interacts-with-app",
+  "title": "User Interacts With App",
+  "description": "Details",
+  "source": "@site/docs/relationships/user-interacts-with-app.md",
+  "sourceDirName": "relationships",
+  "slug": "/relationships/user-interacts-with-app",
+  "permalink": "/relationships/user-interacts-with-app",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "user-interacts-with-app",
+    "title": "User Interacts With App"
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "The Database",
+    "permalink": "/nodes/the-database"
+  },
+  "next": {
+    "title": "App To Database",
+    "permalink": "/relationships/app-to-database"
+  }
+}

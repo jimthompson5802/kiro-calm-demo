@@ -1,0 +1,63 @@
+{
+    "$schema": "https://calm.finos.org/release/1.1/meta/calm.json",
+    "unique-id": "my-business-system",
+    "name": "My Business System",
+    "description": "A sample business system demonstrating CALM architecture with user interaction",
+    "nodes": [
+        {
+            "unique-id": "the-kiro-user",
+            "node-type": "actor",
+            "name": "The KIRO User",
+            "description": "End user who interacts with the business system"
+        },
+        {
+            "unique-id": "the-application",
+            "node-type": "system",
+            "name": "The Application",
+            "description": "Core business application system",
+            "interfaces": [
+                {
+                    "unique-id": "app-interface",
+                    "url": "https://app.example.com"
+                }
+            ]
+        },
+        {
+            "unique-id": "the-database",
+            "node-type": "database",
+            "name": "The Database",
+            "description": "The Application Database",
+            "interfaces": [
+                {
+                    "unique-id": "db-connection",
+                    "host": "database.internal.local",
+                    "port": 5432
+                }
+            ]
+        }
+    ],
+    "relationships": [
+        {
+            "unique-id": "user-interacts-with-app",
+            "description": "Accesses and uses the business application through",
+            "relationship-type": {
+                "interacts": {
+                    "actor": "the-kiro-user",
+                    "nodes": ["the-application"]
+                }
+            },
+            "protocol": "HTTPS"
+        },
+        {
+            "unique-id": "app-to-database",
+            "description": "Stores and retrieves application data from",
+            "relationship-type": {
+                "connects": {
+                    "source": { "node": "the-application" },
+                    "destination": { "node": "the-database" }
+                }
+            },
+            "protocol": "JDBC"
+        }
+    ]
+}
