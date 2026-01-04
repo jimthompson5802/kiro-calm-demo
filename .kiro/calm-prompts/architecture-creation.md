@@ -1,7 +1,3 @@
----
-inclusion: manual
----
-
 # CALM Architecture Creation Guide
 
 ## Critical Requirements

@@ -1,7 +1,3 @@
----
-inclusion: manual
----
-
 # CALM Relationship Creation Guide
 
 ## Critical Requirements

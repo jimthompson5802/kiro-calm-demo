@@ -1,7 +1,3 @@
----
-inclusion: manual
----
-
 # CALM Node Creation Guide
 
 ## Critical Requirements

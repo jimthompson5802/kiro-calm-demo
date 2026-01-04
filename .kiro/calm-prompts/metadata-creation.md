@@ -1,7 +1,3 @@
----
-inclusion: manual
----
-
 # CALM Metadata Creation Guide
 
 ## Critical Requirements

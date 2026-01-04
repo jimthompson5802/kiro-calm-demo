@@ -1,7 +1,3 @@
----
-inclusion: manual
----
-
 # CALM Pattern Creation Guide
 
 ## Critical Requirements

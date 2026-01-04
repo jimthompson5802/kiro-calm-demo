@@ -1,7 +1,3 @@
----
-inclusion: manual
----
-
 # CALM Control Creation Guide
 
 ## Critical Requirements

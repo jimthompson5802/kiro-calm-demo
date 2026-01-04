@@ -1,7 +1,3 @@
----
-inclusion: manual
----
-
 # CALM Interface Creation Guide
 
 ## Critical Requirements

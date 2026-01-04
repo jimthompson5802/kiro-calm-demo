@@ -1,7 +1,3 @@
----
-inclusion: manual
----
-
 # CALM Flow Creation Guide
 
 ## Critical Requirements

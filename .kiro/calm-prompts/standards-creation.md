@@ -1,7 +1,3 @@
----
-inclusion: manual
----
-
 # CALM Standards Creation Guide
 
 ## Critical Requirements

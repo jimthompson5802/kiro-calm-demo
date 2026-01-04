@@ -1,7 +1,3 @@
----
-inclusion: manual
----
-
 # CALM CLI Instructions
 
 The CALM CLI provides command-line utilities for working with Common Architecture Language Model (CALM) files. This guide summarizes the primary commands and their usage.
